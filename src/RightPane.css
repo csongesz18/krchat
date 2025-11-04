@@ -1,0 +1,36 @@
+.RightPane {
+    grid-template-rows: auto 1fr auto;
+}
+
+.conversation-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-inline: 8px;
+}
+
+.conversation-header button {
+    background: #2ae;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.messages {
+    overflow-y: auto;
+    padding: 8px;
+    justify-items: start;
+    align-content: start;
+    gap: 8px;
+    grid-template-rows: auto;
+}
+
+/* Ha az ablak szélesebb, mint 650px, a "Back" gomb eltűnik */
+@media (min-width: 650px) {
+    .conversation-header button {
+        display: none;
+    }
+}

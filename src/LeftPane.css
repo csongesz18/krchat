@@ -1,0 +1,17 @@
+.LeftPane { 
+    grid-template-rows: auto auto 1fr;   /* Függőlegesen két részre osztjuk, a felső csak egy soros, az alsó a 
+    maradék helyet veszi fel */ 
+    border-right: 1px solid gray; /* Elválasztó keret a jobb oldalon */ 
+
+    &>p{
+        padding-inline: 8px;
+        font-weight: bold;
+        text-align: end;
+    }
+
+    .conversations { 
+        overflow-y: auto; 
+        align-content: start;
+        grid-template-rows: auto;
+    }
+} 

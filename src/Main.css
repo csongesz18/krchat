@@ -1,0 +1,28 @@
+.Main {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* 1/3 - 2/3 arányban osztjuk két részre */
+    overflow: hidden;
+}
+
+/* --- Mobil nézet (max 650px) --- */
+@media (max-width: 650px) {
+    .Main.left {
+        grid-template-columns: 1fr 0; /* csak a bal oldal látszik */
+    }
+
+    .Main.right {
+        grid-template-columns: 0 1fr; /* csak a jobb oldal látszik */
+    }
+
+    .Main.left .RightPane {
+        overflow: hidden;
+    }
+
+    .Main.right .LeftPane {
+        overflow: hidden;
+    }
+
+    .LeftPane {
+        border-right: none; /* mobilon ne legyen elválasztó vonal */
+    }
+}

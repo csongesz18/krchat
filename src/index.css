@@ -1,0 +1,79 @@
+:root {
+  --html-background: #333336;
+  --html-color: white;
+  --font-family: 'Segoe UI', sans-serif;
+  --font-size: 16px;
+  --button-background: #2ae;
+  --button-background-hover: #3cf;
+  --button-background-active: #17b;
+  --input-background: black;
+}
+
+.theme-red {
+  --html-background: #3b0000;
+  --html-color: #fff5f5;
+  --button-background: #e33;
+  --button-background-hover: #f44;
+  --button-background-active: #c11;
+  --input-background: #220000;
+  --font-family: 'Arial Black', sans-serif;
+}
+
+html, body, div {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid: minmax(0, 1fr) / minmax(0, 1fr);
+}
+
+body {
+  min-height: 100vh;
+  max-height: 100vh;
+}
+
+html {
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: 1.5;
+  background: var(--html-background);
+  color: var(--html-color);
+}
+
+input, button, a {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  border: 0;
+  color: inherit;
+}
+
+input {
+  background: var(--input-background);
+}
+
+button {
+  padding: 8px 16px;
+  background: var(--button-background);
+  font-weight: 600;
+  border-radius: 7px;
+  box-shadow: 1px 2px 10px black;
+  transition: all 145ms ease-out;
+}
+
+button:hover {
+  background: var(--button-background-hover);
+  box-shadow: 2px 5px 20px black;
+}
+
+button:active {
+  background: var(--button-background-active);
+  box-shadow: none;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
